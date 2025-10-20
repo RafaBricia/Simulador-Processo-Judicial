@@ -1,0 +1,66 @@
+.titulo-AbrirProcesso{
+   color: var(--cinza-escuro);
+    margin-bottom: 20px;
+}
+
+.bodyAbrirProcesso{
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+.formularioAbrirProcesso label{
+    color: var(--cinza-escuro);
+    margin-top: 5px;
+}
+
+
+.formularioAbrirProcesso input, select, textarea{
+    width: 97%;
+    color: var(--cinza-medio2);
+}
+
+
+.selectAbrirProcesso, textarea{
+    width: 100%;
+    font-family: 'Montserrat';
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 15px;
+    background-color: transparent;
+    color: var(--cinza-medio2);
+    border: 1px solid var(--cinza-escuro);
+    font-size: 14px;
+    box-shadow: -4px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+textarea{
+    height: 130px;
+    width: 98%;
+    padding-top: 10px;
+}
+
+.blocoInfo1, .blocoInfo2, .blocoInfo3, .blocoInfo4{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.formularioAbrirProcesso{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.blocoInfo4 .btnAbrirProcesso{
+    margin-top: 130px;
+    width: 40%;
+    height: 40px;
+    border-radius: 20px;
+    background-color: var(--cinza-escuro);
+    color: var(--off-white);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    font-family: 'Montserrat';
+}

@@ -1,0 +1,94 @@
+.body-login-aluno {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--cinza-claro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif; /* aplica a fonte */
+}
+
+.login-aluno {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    max-width: 590px;
+    width: 100%;
+    height: auto;
+    background-color: var(--off-white);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: -4px 4px 100px rgba(0, 0, 0, 0.3);
+}
+
+
+.container-login{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    margin-bottom: 5%;
+
+}
+
+.titulo {
+    font-size: 48px;
+    color: var(--cinza-escuro);
+    margin: 0;
+}
+
+.info-login-aluno{
+    margin-top: 25px;
+    font-size: 16px;
+    color: var(--cinza-medio2);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 90%;
+}
+
+form label{
+    font-size: 14px;
+    color: var(--cinza-escuro);
+    text-align: left;
+}
+
+form input{
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid var(--cinza-escuro);
+    background-color: #EBEBEB;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: -4px 4px 10px rgba(0,0,0,0.1);
+
+}
+
+.btn-login-aluno {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 10%;
+    font-size: 15px;
+}
+
+.btn-entrar {
+    padding: 10px 25px;
+    background-color: var(--cinza-medio);
+    color: var(--cinza-escuro);
+    border: 1px solid var(--cinza-escuro);
+    border-radius: 20px;
+    box-shadow: -4px 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.btn-info a{
+    background: none;
+    border: none;
+    color: var(--cinza-escuro);
+    cursor: pointer;
+}

@@ -1,0 +1,73 @@
+.sideBar {
+  background-color: var(--cinza-escuro);
+  width: 75px; 
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  position: fixed;
+  z-index: 10;
+}
+
+.sideBar-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.sideBar-item {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 75px;
+  cursor: pointer;
+}
+
+.btn-sideBar {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75px;
+  height: 40px;
+  z-index: 2;
+}
+
+.btn-sideBar svg {
+  color: var(--off-white);
+  font-size: 23px;
+  transition: 0.2s ease;
+}
+
+.label {
+  position: absolute;
+  right: 120%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--cinza-texto);
+  font-size: 15px;
+  margin-left: 15px; 
+  white-space: nowrap;
+  transition: 0.2s ease;
+  color: var(--cinza-escuro);
+}
+
+.sideBar-item:hover .btn-sideBar svg {
+  color: var(--off-white);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.sideBar-item:hover .label{
+  color: brown;
+}
+
+.logo-sideBar {
+  width: 40px;
+  height: auto;
+  margin-bottom: 10px;
+}

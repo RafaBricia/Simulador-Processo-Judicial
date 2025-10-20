@@ -1,0 +1,93 @@
+.body-EntrarComo {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--cinza-claro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif; /* aplica a fonte */
+}
+
+.EntrarComo {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    max-width: 590px;
+    width: 100%;
+    height: auto;
+    background-color: var(--off-white);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: -4px 4px 100px rgba(0, 0, 0, 0.3);
+}
+
+
+.titulo {
+    font-size: 48px;
+    color: var(--cinza-escuro);
+    margin: 0;
+}
+
+.info-EntrarComo{
+    margin-top: 10px;
+    margin-bottom: 50px;
+    font-size: 16px;
+    color: var(--cinza-medio2);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 90%;
+}
+
+.btn-Entrar{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-self: center;
+    font-size: 15px;
+}
+
+.btn-login{
+    margin: 0;
+    width: 190px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    background-color: var(--cinza-medio);
+    color: var(--cinza-escuro);
+    border: 1px solid var(--cinza-escuro);
+    border-radius: 20px;
+    box-shadow: -4px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.btn-EntrarComo {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 10%;
+    font-size: 15px;
+}
+
+.btn-entrar {
+    padding: 10px 25px;
+    background-color: var(--cinza-medio);
+    color: var(--cinza-escuro);
+    border: 1px solid var(--cinza-escuro);
+    border-radius: 20px;
+    box-shadow: -4px 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.btn-info a{
+    background: none;
+    border: none;
+    color: var(--cinza-escuro);
+    cursor: pointer;
+}

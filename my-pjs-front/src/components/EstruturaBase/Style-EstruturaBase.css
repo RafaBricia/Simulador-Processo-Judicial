@@ -1,0 +1,27 @@
+.tituloEstruturaBase {
+    position: fixed; 
+    top: 0;
+    width: calc(100% - 80px);
+    z-index: 10;
+    margin: 0;
+  }
+
+.bodyEstruturaBase {
+    display: flex;
+    margin-top: 200px; 
+    margin-left: 300px;
+    height: calc(100vh - 120px); 
+    width: calc(100% - 80px); 
+    overflow: auto;
+
+}
+
+.containerChildren{
+  margin-top: 50px;
+  height: 550px;
+  width: 73.4vw;
+  background-color: var(--cinza-claro2);
+  display: block;
+  box-shadow: 0px 0px 100px rgba(0, 0, 0, 0.5);
+  position: fixed;
+}

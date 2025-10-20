@@ -1,0 +1,31 @@
+.containerHome {
+    margin-top: 10px;
+    margin-left: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.containerHome h3{
+    color: var(--cinza-escuro);
+    border-bottom: 5px solid var(--cinza-claro2);
+    padding-left: 15px;
+}
+
+.cardGrande{
+    border-radius: 20px;
+    width: 720px;
+    height: 250px;
+    background-color: var(--off-white);
+    border: 1px solid var(--cinza-medio);
+}
+
+.cardPequeno{
+    border-radius: 20px;
+    width: 540px;
+    height: 250px;
+    background-color: var(--off-white);
+    border: 1px solid var(--cinza-medio);
+}

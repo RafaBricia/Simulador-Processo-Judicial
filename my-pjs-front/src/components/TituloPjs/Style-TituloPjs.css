@@ -1,0 +1,24 @@
+.container-tituloPJS{
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    margin-left: 80px;
+    margin-top: 55px;
+}
+
+.barraTitulo{
+    width: 20px;
+    height: 100px;
+    background-color: var(--cinza-escuro);
+}
+
+.tituloPJS{
+    color: var(--cinza-escuro);
+    margin-top: 12px;
+}
+.subtituloPJS{
+    color: var(--cinza-medio2);
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: -20px;
+}
